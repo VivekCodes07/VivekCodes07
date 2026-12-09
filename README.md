@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0C4A6E,100:38BDF8&height=250&section=header&text=ThisAintHim&fontSize=58&fontColor=E2E8F0&fontAlignY=38&animation=fadeIn&desc=Backend-Focused%20Full%20Stack%20Engineer&descSize=17&descAlignY=60&descColor=CBD5E1" width="100%" alt="ThisAintHim, Backend-Focused Full Stack Engineer" />
@@ -9,7 +10,7 @@
 <br /><br />
 
 <a href="https://github.com/vivekcodes07"><img src="https://img.shields.io/badge/GitHub-vivekcodes07-0B1120?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://vivekcodes07.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=0B1120" alt="Portfolio" /></a>
+<a href="https://vivekcodes07.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=0B1120" alt="Portfolio" /></a>
 <a href="https://x.com/sherlock_codes"><img src="https://img.shields.io/badge/X-Follow-475569?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://www.instagram.com/thisainthim___/"><img src="https://img.shields.io/badge/Instagram-Follow-0C4A6E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
@@ -70,27 +71,27 @@ Hey, I'm **ThisAintHim**. I live on the backend, the part nobody sees until it b
 </div>
 
 ```text
-        CLIENT REQUEST
-              |
-              v
-   +------------------------+
-   |  TypeScript + Express  |
-   |       API layer        |
-   +------------------------+
-              |
-              v
-   +------------------------+
-   |       Core logic       |
-   +------------------------+
-              |
-              v
-   +------------------------+
-   |    MongoDB / MySQL     |
-   |      persistence       |
-   +------------------------+
-              |
-              v
-        JSON RESPONSE
+       CLIENT REQUEST
+             |
+             v
+  +------------------------+
+  |  TypeScript + Express  |
+  |       API layer        |
+  +------------------------+
+             |
+             v
+  +------------------------+
+  |       Core logic       |
+  +------------------------+
+             |
+             v
+  +------------------------+
+  |    MongoDB / MySQL     |
+  |      persistence       |
+  +------------------------+
+             |
+             v
+       JSON RESPONSE
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:38BDF8,100:0B1120&height=2" width="100%" alt="" />
@@ -170,7 +171,7 @@ Hey, I'm **ThisAintHim**. I live on the backend, the part nobody sees until it b
 
   <a href="https://github.com/vivekcodes07">GitHub</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://vivekcodes07.github.io/Portfolio/">Portfolio</a>
+  <a href="https://vivekcodes07.github.io/portfolio/">Portfolio</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://x.com/sherlock_codes">X</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
