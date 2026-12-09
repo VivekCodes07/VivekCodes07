@@ -1,202 +1,165 @@
 <div align="center">
 
-<br />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:0C4A6E,100:38BDF8&height=230&section=header&text=ThisAintHim&fontSize=54&fontColor=E2E8F0&fontAlignY=40&animation=fadeIn&desc=Backend-Focused%20Full%20Stack%20Engineer&descSize=17&descAlignY=62&descColor=CBD5E1" width="100%" alt="ThisAintHim, Backend-Focused Full Stack Engineer" />
 
-<table width="100%">
-  <tr>
-    <td width="68%" valign="middle">
-      <p><sub><code>BACKEND ENGINEERING · CHANDIGARH · BUILDING IN PUBLIC</code></sub></p>
-      <h1>ThisAintHim</h1>
-      <h3>Backend-Focused Full Stack Engineer</h3>
-      <p>
-        Designing resilient APIs, scalable backend architectures, and data-driven systems with
-        <strong>JavaScript</strong>, <strong>TypeScript</strong>, and <strong>Node.js</strong>.
-      </p>
-      <p>
-        <sub><em>"Building systems, understanding the details, and figuring things out along the way."</em></sub>
-      </p>
-      <br />
-      <p>
-        <a href="https://github.com/vivekcodes07">
-          <img src="https://img.shields.io/badge/GitHub-vivekcodes07-38BDF8?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0B1120" alt="GitHub" />
-        </a>
-        <a href="https://vivekcodes07.github.io/Portfolio/">
-          <img src="https://img.shields.io/badge/Portfolio-Website-0B1120?style=for-the-badge&logo=vercel&logoColor=CBD5E1&labelColor=0B1120&color=475569" alt="Portfolio" />
-        </a>
-        <a href="https://x.com/sherlock_codes">
-          <img src="https://img.shields.io/badge/X-@sherlock__codes-0B1120?style=for-the-badge&logo=x&logoColor=CBD5E1&labelColor=0B1120&color=475569" alt="X" />
-        </a>
-      </p>
-    </td>
-    <td width="32%" valign="middle" align="center">
-      <img src="https://avatars.githubusercontent.com/u/199031186?u=02d62771fd36ef8bee3a9e595748c19e6e2e0870&amp;v=4" width="176" alt="ThisAintHim GitHub avatar" />
-      <br />
-      <sub><code>@vivekcodes07</code></sub>
-    </td>
-  </tr>
-</table>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=420&height=40&lines=Designing+resilient+APIs;Scalable+backend+architectures;Data-driven+systems;Building+in+public" alt="Designing resilient APIs, scalable backends, data-driven systems" />
 
+<img src="https://avatars.githubusercontent.com/u/199031186?u=02d62771fd36ef8bee3a9e595748c19e6e2e0870&v=4" width="110" alt="ThisAintHim avatar" />
+
+<br /><br />
+
+<a href="https://github.com/vivekcodes07"><img src="https://img.shields.io/badge/GitHub-vivekcodes07-0B1120?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://vivekcodes07.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=flat&logo=googlechrome&logoColor=0B1120" alt="Portfolio" /></a>
+<a href="https://x.com/sherlock_codes"><img src="https://img.shields.io/badge/X-@sherlock__codes-475569?style=flat&logo=x&logoColor=white" alt="X" /></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:38BDF8,100:0B1120&height=2" width="100%" alt="" />
+
+<div align="center">
+  <sub><code>01</code></sub>
+  <h2>About</h2>
+</div>
+
+Hey, I'm **ThisAintHim**. I live on the backend, the part nobody sees until it breaks.
+
+- **What I do:** build APIs that don't fall over, and data layers that don't lose their mind
+- **How I work:** I don't just copy what works. I dig until I know *why* it works
+- **Where I'm at:** learning loudly, shipping often and writing it all down in public
+- **What's next:** deeper into system design, and better software every week
+
+> *"Building systems, understanding the details, and figuring things out along the way."*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:38BDF8,100:0B1120&height=2" width="100%" alt="" />
+
+<div align="center">
+  <sub><code>02</code></sub>
+  <h2>Technical Skills</h2>
+
+  <sub><b>LANGUAGES</b></sub><br />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,java,py,c,cpp&theme=light" />
+    <img src="https://skillicons.dev/icons?i=js,ts,java,py,c,cpp&theme=dark" alt="JavaScript, TypeScript, Java, Python, C, C++" />
+  </picture>
+
+  <br /><br />
+
+  <sub><b>BACKEND</b></sub><br />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express.js" />
+  </picture>
+
+  <br /><br />
+
+  <sub><b>DATABASES</b></sub><br />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,mysql&theme=light" />
+    <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB, MySQL" />
+  </picture>
 </div>
 
 <br />
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:38BDF8,100:0B1120&height=2" width="100%" alt="" />
 
-## Engineering Focus
+<div align="center">
+  <sub><code>03</code></sub>
+  <h2>How I Build</h2>
+</div>
 
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <h3>Backend Architecture</h3>
-      <p>Focused on server-side engineering, scalable applications, RESTful APIs, and understanding how systems behave under the hood.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Primary Languages</h3>
-      <p><strong>JavaScript</strong> and <strong>TypeScript</strong> as my core languages for building structured, maintainable, and type-safe backend services.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Data &amp; Runtime</h3>
-      <p>Building with <strong>Node.js</strong>, <strong>Express.js</strong>, <strong>MongoDB</strong>, and <strong>Java</strong>—documenting concepts and shipping consistently.</p>
-    </td>
-  </tr>
-</table>
+```text
+        CLIENT REQUEST
+              |
+              v
+   +------------------------+
+   |  TypeScript + Express  |
+   |       API layer        |
+   +------------------------+
+              |
+              v
+   +------------------------+
+   |       Core logic       |
+   +------------------------+
+              |
+              v
+   +------------------------+
+   |    MongoDB / MySQL     |
+   |      persistence       |
+   +------------------------+
+              |
+              v
+        JSON RESPONSE
+```
 
-<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:38BDF8,100:0B1120&height=2" width="100%" alt="" />
 
----
+<div align="center">
+  <sub><code>04</code></sub>
+  <h2>Featured Repositories</h2>
+</div>
 
-## Technical Toolkit
+**[BlockVote](https://github.com/VivekCodes07/blockvote-app)**
+A blockchain-based e-voting system, with a React + Vite dashboard and a Node.js + Express backend.
+<sub>`React` `Vite` `Node.js` `Express`</sub>
 
-### Primary Languages
+**[BackendForge](https://github.com/VivekCodes07/BackendForge)**
+Exploring and building with MongoDB and backend technologies.
+<sub>`JavaScript` `MongoDB`</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-100%25-38BDF8?style=for-the-badge&logo=javascript&logoColor=38BDF8&labelColor=0B1120" alt="JavaScript 100%" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/TypeScript-100%25-38BDF8?style=for-the-badge&logo=typescript&logoColor=38BDF8&labelColor=0B1120" alt="TypeScript 100%" />
-</p>
+**[BackendJournal](https://github.com/VivekCodes07/BackendJournal)**
+Backend concepts, experiments and patterns, documented along the way.
+<sub>`JavaScript`</sub>
 
-### Backend Technologies &amp; Core Stack
+**[TheDSAJournal](https://github.com/VivekCodes07/TheDSAJournal)**
+Data structures, algorithms and problem-solving patterns, documented in depth.
+<sub>`DSA`</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-95%25-475569?style=for-the-badge&logo=nodedotjs&logoColor=CBD5E1&labelColor=0B1120" alt="Node.js 95%" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Express.js-95%25-475569?style=for-the-badge&logo=express&logoColor=CBD5E1&labelColor=0B1120" alt="Express.js 95%" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/MongoDB-95%25-475569?style=for-the-badge&logo=mongodb&logoColor=CBD5E1&labelColor=0B1120" alt="MongoDB 95%" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Java-90%25-475569?style=for-the-badge&logo=openjdk&logoColor=CBD5E1&labelColor=0B1120" alt="Java 90%" />
-</p>
+**[TypeScript_Logs](https://github.com/VivekCodes07/TypeScript_Logs)**
+Type-safe architecture and my journey through the TypeScript ecosystem.
+<sub>`TypeScript`</sub>
 
-<br />
+**[JavaScript-Concept-Archive](https://github.com/VivekCodes07/JavaScript-Concept-Archive)**
+All my JavaScript notes and concepts in one place.
+<sub>`JavaScript`</sub>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:38BDF8,100:0B1120&height=2" width="100%" alt="" />
 
-## Selected Projects
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/VivekCodes07/JavaScript-Concept-Archive">JavaScript-Concept-Archive</a></h3>
-      <p>All my JavaScript learning notes and concepts in one place.</p>
-      <p><sub><code>JavaScript</code> &nbsp;·&nbsp; ★ 1</sub></p>
-      <p><a href="https://github.com/VivekCodes07/JavaScript-Concept-Archive"><strong>View Repository →</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/VivekCodes07/BackendForge">BackendForge</a></h3>
-      <p>Exploring and building with MongoDB and backend technologies.</p>
-      <p><sub><code>JavaScript</code> &nbsp;·&nbsp; <code>MongoDB</code> &nbsp;·&nbsp; ★ 1</sub></p>
-      <p><a href="https://github.com/VivekCodes07/BackendForge"><strong>View Repository →</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/VivekCodes07/BackendJournal">BackendJournal</a></h3>
-      <p>Backend concepts, experiments, and learning documented along the way.</p>
-      <p><sub><code>JavaScript</code> &nbsp;·&nbsp; ★ 2</sub></p>
-      <p><a href="https://github.com/VivekCodes07/BackendJournal"><strong>View Repository →</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/VivekCodes07/TypeScript_Logs">TypeScript_Logs</a></h3>
-      <p>A developer documenting their journey through the TypeScript ecosystem.</p>
-      <p><sub><code>TypeScript</code> &nbsp;·&nbsp; ★ 1</sub></p>
-      <p><a href="https://github.com/VivekCodes07/TypeScript_Logs"><strong>View Repository →</strong></a></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <sub><code>05</code></sub>
+  <h2>GitHub Activity</h2>
+</div>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=vivekcodes07&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199031186%3Fu%3D02d62771fd36ef8bee3a9e595748c19e6e2e0870%26v%3D4&repos=vivekcodes07%2FJavaScript-Concept-Archive%2Cvivekcodes07%2FBackendForge%2Cvivekcodes07%2FBackendJournal%2Cvivekcodes07%2FTypeScript_Logs&v=recruiter-projects-1&mode=light" />
-    <img src="https://www.gitskins.com/api/section/projects?username=vivekcodes07&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199031186%3Fu%3D02d62771fd36ef8bee3a9e595748c19e6e2e0870%26v%3D4&repos=vivekcodes07%2FJavaScript-Concept-Archive%2Cvivekcodes07%2FBackendForge%2Cvivekcodes07%2FBackendJournal%2Cvivekcodes07%2FTypeScript_Logs&v=recruiter-projects-1&mode=dark" width="100%" alt="ThisAintHim selected projects" />
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=vivekcodes07&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199031186%3Fu%3D02d62771fd36ef8bee3a9e595748c19e6e2e0870%26v%3D4&v=recruiter-stats-1&mode=light" />
+    <img src="https://www.gitskins.com/api/section/stats?username=vivekcodes07&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199031186%3Fu%3D02d62771fd36ef8bee3a9e595748c19e6e2e0870%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="GitHub statistics" />
   </picture>
-</p>
-
-<br />
-
----
-
-## GitHub Statistics
-
-<table width="100%">
-  <tr>
-    <td width="25%" align="center">
-      <h2>19</h2>
-      <sub>REPOSITORIES</sub>
-    </td>
-    <td width="25%" align="center">
-      <h2>8</h2>
-      <sub>TOTAL STARS</sub>
-    </td>
-    <td width="25%" align="center">
-      <h2>538</h2>
-      <sub>CONTRIBUTIONS</sub>
-    </td>
-    <td width="25%" align="center">
-      <h2>28</h2>
-      <sub>FOLLOWERS</sub>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vivekcodes07">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=vivekcodes07&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199031186%3Fu%3D02d62771fd36ef8bee3a9e595748c19e6e2e0870%26v%3D4&v=recruiter-stats-1&mode=light" />
-      <img src="https://www.gitskins.com/api/section/stats?username=vivekcodes07&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199031186%3Fu%3D02d62771fd36ef8bee3a9e595748c19e6e2e0870%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="ThisAintHim GitHub statistics" />
-    </picture>
-  </a>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vivekcodes07&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199031186%3Fu%3D02d62771fd36ef8bee3a9e595748c19e6e2e0870%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-    <img src="https://www.gitskins.com/api/section/heatmap?username=vivekcodes07&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199031186%3Fu%3D02d62771fd36ef8bee3a9e595748c19e6e2e0870%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="ThisAintHim contribution activity graph" />
+    <img src="https://www.gitskins.com/api/section/heatmap?username=vivekcodes07&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F199031186%3Fu%3D02d62771fd36ef8bee3a9e595748c19e6e2e0870%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Contribution heatmap" />
   </picture>
 </p>
 
-<br />
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:38BDF8,100:0B1120&height=2" width="100%" alt="" />
 
 <div align="center">
+  <sub><code>06</code></sub>
+  <h2>Connect</h2>
 
-<br />
+  Open to backend engineering roles, scalable product work<br />
+  and thoughtful technical conversations.
 
-<h2>Let's build something meaningful.</h2>
-<p>Open to backend engineering roles, scalable product work, and thoughtful technical conversations.</p>
+  <br /><br />
 
-<br />
-
-<p>
   <a href="https://github.com/vivekcodes07">GitHub</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://vivekcodes07.github.io/Portfolio/">Portfolio</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://x.com/sherlock_codes">X</a>
-</p>
-
-<br />
-
-<p><sub>ThisAintHim · <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vivekcodes07">GitSkins</a></sub></p>
-
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:0C4A6E,100:38BDF8&height=110&section=footer" width="100%" alt="" />
