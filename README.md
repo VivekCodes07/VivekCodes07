@@ -1,16 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:0C4A6E,100:38BDF8&height=230&section=header&text=ThisAintHim&fontSize=54&fontColor=E2E8F0&fontAlignY=40&animation=fadeIn&desc=Backend-Focused%20Full%20Stack%20Engineer&descSize=17&descAlignY=62&descColor=CBD5E1" width="100%" alt="ThisAintHim, Backend-Focused Full Stack Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0C4A6E,100:38BDF8&height=250&section=header&text=ThisAintHim&fontSize=58&fontColor=E2E8F0&fontAlignY=38&animation=fadeIn&desc=Backend-Focused%20Full%20Stack%20Engineer&descSize=17&descAlignY=60&descColor=CBD5E1" width="100%" alt="ThisAintHim, Backend-Focused Full Stack Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=420&height=40&lines=Designing+resilient+APIs;Scalable+backend+architectures;Data-driven+systems;Building+in+public" alt="Designing resilient APIs, scalable backends, data-driven systems" />
 
-<img src="https://avatars.githubusercontent.com/u/199031186?u=02d62771fd36ef8bee3a9e595748c19e6e2e0870&v=4" width="110" alt="ThisAintHim avatar" />
+<img src="https://github.com/vivekcodes07.png" width="110" alt="ThisAintHim avatar" />
 
 <br /><br />
 
-<a href="https://github.com/vivekcodes07"><img src="https://img.shields.io/badge/GitHub-vivekcodes07-0B1120?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://vivekcodes07.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=flat&logo=googlechrome&logoColor=0B1120" alt="Portfolio" /></a>
-<a href="https://x.com/sherlock_codes"><img src="https://img.shields.io/badge/X-@sherlock__codes-475569?style=flat&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://github.com/vivekcodes07"><img src="https://img.shields.io/badge/GitHub-vivekcodes07-0B1120?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://vivekcodes07.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=0B1120" alt="Portfolio" /></a>
+<a href="https://x.com/sherlock_codes"><img src="https://img.shields.io/badge/X-Follow-475569?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.instagram.com/thisainthim___/"><img src="https://img.shields.io/badge/Instagram-Follow-0C4A6E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 </div>
 
@@ -97,31 +98,43 @@ Hey, I'm **ThisAintHim**. I live on the backend, the part nobody sees until it b
 <div align="center">
   <sub><code>04</code></sub>
   <h2>Featured Repositories</h2>
+
+  <a href="https://github.com/VivekCodes07/blockvote-app"><b>BlockVote</b></a><br />
+  <sub>A blockchain-based e-voting system, with a React + Vite dashboard and a Node.js + Express backend.</sub><br />
+  <sub><code>React</code> <code>Vite</code> <code>Node.js</code> <code>Express</code></sub>
+
+  <br /><br />
+
+  <a href="https://github.com/VivekCodes07/BackendForge"><b>BackendForge</b></a><br />
+  <sub>Exploring and building with MongoDB and backend technologies.</sub><br />
+  <sub><code>JavaScript</code> <code>MongoDB</code></sub>
+
+  <br /><br />
+
+  <a href="https://github.com/VivekCodes07/BackendJournal"><b>BackendJournal</b></a><br />
+  <sub>Backend concepts, experiments and patterns, documented along the way.</sub><br />
+  <sub><code>JavaScript</code></sub>
+
+  <br /><br />
+
+  <a href="https://github.com/VivekCodes07/TheDSAJournal"><b>TheDSAJournal</b></a><br />
+  <sub>Data structures, algorithms and problem-solving patterns, documented in depth.</sub><br />
+  <sub><code>DSA</code></sub>
+
+  <br /><br />
+
+  <a href="https://github.com/VivekCodes07/TypeScript_Logs"><b>TypeScript_Logs</b></a><br />
+  <sub>Type-safe architecture and my journey through the TypeScript ecosystem.</sub><br />
+  <sub><code>TypeScript</code></sub>
+
+  <br /><br />
+
+  <a href="https://github.com/VivekCodes07/JavaScript-Concept-Archive"><b>JavaScript-Concept-Archive</b></a><br />
+  <sub>All my JavaScript notes and concepts in one place.</sub><br />
+  <sub><code>JavaScript</code></sub>
 </div>
 
-**[BlockVote](https://github.com/VivekCodes07/blockvote-app)**
-A blockchain-based e-voting system, with a React + Vite dashboard and a Node.js + Express backend.
-<sub>`React` `Vite` `Node.js` `Express`</sub>
-
-**[BackendForge](https://github.com/VivekCodes07/BackendForge)**
-Exploring and building with MongoDB and backend technologies.
-<sub>`JavaScript` `MongoDB`</sub>
-
-**[BackendJournal](https://github.com/VivekCodes07/BackendJournal)**
-Backend concepts, experiments and patterns, documented along the way.
-<sub>`JavaScript`</sub>
-
-**[TheDSAJournal](https://github.com/VivekCodes07/TheDSAJournal)**
-Data structures, algorithms and problem-solving patterns, documented in depth.
-<sub>`DSA`</sub>
-
-**[TypeScript_Logs](https://github.com/VivekCodes07/TypeScript_Logs)**
-Type-safe architecture and my journey through the TypeScript ecosystem.
-<sub>`TypeScript`</sub>
-
-**[JavaScript-Concept-Archive](https://github.com/VivekCodes07/JavaScript-Concept-Archive)**
-All my JavaScript notes and concepts in one place.
-<sub>`JavaScript`</sub>
+<br />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:38BDF8,100:0B1120&height=2" width="100%" alt="" />
 
@@ -160,6 +173,8 @@ All my JavaScript notes and concepts in one place.
   <a href="https://vivekcodes07.github.io/Portfolio/">Portfolio</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://x.com/sherlock_codes">X</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.instagram.com/thisainthim___/">Instagram</a>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:0C4A6E,100:38BDF8&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0C4A6E,100:38BDF8&height=110&section=footer" width="100%" alt="" />
